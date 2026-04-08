@@ -1,0 +1,66 @@
+type UserId = text;
+type User = 
+ record {
+   avatarUrl: text;
+   bio: text;
+   displayName: text;
+   followersCount: nat;
+   followingCount: nat;
+   id: UserId;
+   isOnline: bool;
+   username: text;
+ };
+type Timestamp = int;
+type StoryId = text;
+type Story = 
+ record {
+   id: StoryId;
+   imageUrl: text;
+   seenBy: vec UserId;
+   timestamp: Timestamp;
+   userId: UserId;
+ };
+type PostId = text;
+type Post = 
+ record {
+   caption: text;
+   commentsCount: nat;
+   id: PostId;
+   imageUrl: text;
+   likesCount: nat;
+   timestamp: Timestamp;
+   userId: UserId;
+ };
+type MessageStatus = 
+ variant {
+   delivered;
+   read;
+   sent;
+ };
+type MessageId = text;
+type Message = 
+ record {
+   chatId: ChatId;
+   id: MessageId;
+   senderId: UserId;
+   status: MessageStatus;
+   "text": text;
+   timestamp: Timestamp;
+ };
+type ChatId = text;
+type Chat = 
+ record {
+   id: ChatId;
+   isGroup: bool;
+   lastMessage: opt text;
+   name: text;
+   participants: vec UserId;
+ };
+service : {
+  getChats: () -> (vec Chat) query;
+  getMessages: (chatId: ChatId) -> (vec Message) query;
+  getPosts: () -> (vec Post) query;
+  getStories: () -> (vec Story) query;
+  getUsers: () -> (vec User) query;
+  ping: () -> (text) query;
+}

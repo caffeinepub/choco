@@ -1,0 +1,27 @@
+{
+  "overview": "Choco is a full-featured social messaging app combining Instagram-style feed, WhatsApp-style direct messaging, and Snapchat-style stories — all wrapped in a vibrant pink theme.",
+  "features": [
+    "Home feed with photo posts, animated likes, and comments",
+    "Stories with 24-hour expiry, progress bar viewer, and seen-by list",
+    "Direct messaging with message status indicators and emoji support",
+    "Group chats with multiple participants",
+    "User profiles with avatars, bios, and follower/following counts",
+    "Full pink gradient theme with hot pink buttons and accents",
+    "Bottom navigation bar for Home, Stories, Chats, and Profile",
+    "Smooth animations and mobile-first responsive layout",
+    "Mock sample data for all features"
+  ],
+  "category": "social",
+  "tags": [
+    "social",
+    "messaging",
+    "stories",
+    "feed",
+    "pink",
+    "mobile",
+    "instagram",
+    "whatsapp",
+    "snapchat"
+  ],
+  "last_updated": "2026-04-08T17:27:59.231Z"
+}
